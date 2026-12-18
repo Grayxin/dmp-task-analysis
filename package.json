@@ -1,0 +1,16 @@
+{
+  "name": "dmp-task-analysis",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DMP 智排 · 项目人力调度与甘特分析平台（支持一键从 DMP 自动导出并实时解析分析）",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "export": "node scripts/dmp-export.cjs",
+    "login": "node scripts/dmp-export.cjs --login"
+  },
+  "dependencies": {
+    "playwright": "^1.65.2"
+  }
+}

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "mem-001",
+    "name": "周鑫",
+    "role": "后端开发",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:14:59.142Z"
+  },
+  {
+    "id": "mem-002",
+    "name": "张进",
+    "role": "经理",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-003",
+    "name": "曹家兴",
+    "role": "架构",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-004",
+    "name": "詹惠英",
+    "role": "应用测试",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-005",
+    "name": "赵刚",
+    "role": "应用测试",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-006",
+    "name": "吕沛嵘",
+    "role": "后端开发",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:14:46.229Z"
+  },
+  {
+    "id": "mem-007",
+    "name": "姚政航",
+    "role": "后端开发",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:14:46.895Z"
+  },
+  {
+    "id": "mem-008",
+    "name": "丁攀文",
+    "role": "运维",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-009",
+    "name": "吴家琪",
+    "role": "前端开发",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-010",
+    "name": "郭翠萍",
+    "role": "应用测试",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-011",
+    "name": "曾文苑",
+    "role": "前端开发",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-012",
+    "name": "郭晓琴",
+    "role": "前端开发",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-013",
+    "name": "王志明",
+    "role": "前端开发",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-014",
+    "name": "刘建菊",
+    "role": "前端开发",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-015",
+    "name": "詹皓文",
+    "role": "经理",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-016",
+    "name": "古映威",
+    "role": "前端开发",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-017",
+    "name": "戴升球",
+    "role": "前端开发",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-018",
+    "name": "李刚",
+    "role": "后端开发",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:14:46.071Z"
+  },
+  {
+    "id": "mem-019",
+    "name": "李静",
+    "role": "应用测试",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-020",
+    "name": "欧子豪",
+    "role": "产品经理",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-021",
+    "name": "陈滢",
+    "role": "产品经理",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-022",
+    "name": "谭义",
+    "role": "后端开发",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:14:46.451Z"
+  },
+  {
+    "id": "mem-023",
+    "name": "方立圆",
+    "role": "产品经理",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-024",
+    "name": "李瑞文",
+    "role": "产品经理",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-025",
+    "name": "罗永宝",
+    "role": "产品经理",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-026",
+    "name": "许文捷",
+    "role": "后端开发",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:14:46.679Z"
+  },
+  {
+    "id": "mem-027",
+    "name": "张云星",
+    "role": "经理",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-028",
+    "name": "卞璐",
+    "role": "经理",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-029",
+    "name": "李敏",
+    "role": "用户体验设计",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-030",
+    "name": "傅文浩",
+    "role": "应用测试",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-031",
+    "name": "王仲欢",
+    "role": "应用测试",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-032",
+    "name": "陈香",
+    "role": "应用测试",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T06:08:11.121Z",
+    "updatedAt": "2026-12-09T06:08:11.121Z"
+  },
+  {
+    "id": "mem-1796800281044-1vw5",
+    "name": "庄浩生",
+    "role": "运营",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T07:11:21.044Z",
+    "updatedAt": "2026-12-09T07:11:21.044Z"
+  },
+  {
+    "id": "mem-1796800296554-2hju",
+    "name": "龚小琴",
+    "role": "",
+    "status": "resigned",
+    "includeInIdle": null,
+    "resignedAt": "2026-12-09T07:11:36.554Z",
+    "createdAt": "2026-12-09T07:11:36.554Z",
+    "updatedAt": "2026-12-09T07:11:36.554Z"
+  },
+  {
+    "id": "mem-1796800298289-un3i",
+    "name": "吴智宏",
+    "role": "",
+    "status": "resigned",
+    "includeInIdle": null,
+    "resignedAt": "2026-12-09T07:11:38.289Z",
+    "createdAt": "2026-12-09T07:11:38.289Z",
+    "updatedAt": "2026-12-09T07:11:38.289Z"
+  },
+  {
+    "id": "mem-1796800299953-sf2b",
+    "name": "25238_已离职",
+    "role": "",
+    "status": "resigned",
+    "includeInIdle": null,
+    "resignedAt": "2026-12-09T07:11:39.953Z",
+    "createdAt": "2026-12-09T07:11:39.953Z",
+    "updatedAt": "2026-12-09T07:11:39.953Z"
+  },
+  {
+    "id": "mem-1796800300921-s8g9",
+    "name": "B-68540_已离职",
+    "role": "",
+    "status": "resigned",
+    "includeInIdle": null,
+    "resignedAt": "2026-12-09T07:11:40.921Z",
+    "createdAt": "2026-12-09T07:11:40.921Z",
+    "updatedAt": "2026-12-09T07:11:40.921Z"
+  },
+  {
+    "id": "mem-1796806533681-an3q",
+    "name": "陈炫树",
+    "role": "",
+    "status": "resigned",
+    "includeInIdle": null,
+    "resignedAt": "2026-12-09T08:55:33.681Z",
+    "createdAt": "2026-12-09T08:55:33.681Z",
+    "updatedAt": "2026-12-09T08:55:33.681Z"
+  },
+  {
+    "id": "mem-1796806535557-d1wd",
+    "name": "李秀琴",
+    "role": "",
+    "status": "resigned",
+    "includeInIdle": null,
+    "resignedAt": "2026-12-09T08:55:35.557Z",
+    "createdAt": "2026-12-09T08:55:35.557Z",
+    "updatedAt": "2026-12-09T08:55:35.557Z"
+  },
+  {
+    "id": "mem-1796806541390-go38",
+    "name": "陈维",
+    "role": "前端开发",
+    "status": "active",
+    "includeInIdle": null,
+    "resignedAt": null,
+    "createdAt": "2026-12-09T08:55:41.390Z",
+    "updatedAt": "2026-12-09T08:55:41.390Z"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "后端开发",
+    "includeInIdle": true
+  },
+  {
+    "name": "前端开发",
+    "includeInIdle": true
+  },
+  {
+    "name": "应用测试",
+    "includeInIdle": true
+  },
+  {
+    "name": "用户体验设计",
+    "includeInIdle": true
+  },
+  {
+    "name": "运维",
+    "includeInIdle": true
+  },
+  {
+    "name": "架构",
+    "includeInIdle": true
+  },
+  {
+    "name": "产品经理",
+    "includeInIdle": false
+  },
+  {
+    "name": "经理",
+    "includeInIdle": false
+  },
+  {
+    "name": "运营",
+    "includeInIdle": true
+  }
+]
